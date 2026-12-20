@@ -1,0 +1,123 @@
+{
+  "generated_at": "2026-12-14T06:24:39",
+  "summary": {
+    "total_threats": 5,
+    "blocked_ips": [],
+    "dangerous_vulns_count": 4
+  },
+  "threats": [
+    {
+      "ip": "50.16.16.211",
+      "requests": 87,
+      "unique_domains": 87,
+      "vt_malicious": 3,
+      "software": [
+        "openssh 7.2"
+      ],
+      "max_cvss": 9.8,
+      "top_cve": "CVE-2016-1908",
+      "risk_score": 68.6,
+      "risk_level": "высокий",
+      "action": "notified (tg mock)",
+      "reasons": [
+        "частые DNS-запросы: 87",
+        "VirusTotal malicious=3",
+        "CVSS 9.8 (CVE-2016-1908)"
+      ]
+    },
+    {
+      "ip": "85.101.222.222",
+      "requests": 53,
+      "unique_domains": 53,
+      "vt_malicious": 0,
+      "software": [
+        "apache http server 2.4.49"
+      ],
+      "max_cvss": 9.8,
+      "top_cve": "CVE-2021-41773",
+      "risk_score": 49.8,
+      "risk_level": "средний",
+      "action": "logged_warning",
+      "reasons": [
+        "частые DNS-запросы: 53",
+        "CVSS 9.8 (CVE-2021-41773)"
+      ]
+    },
+    {
+      "ip": "192.168.1.12",
+      "requests": 23,
+      "unique_domains": 4,
+      "vt_malicious": 0,
+      "software": [
+        "openssh 7.2"
+      ],
+      "max_cvss": 9.8,
+      "top_cve": "CVE-2016-1908",
+      "risk_score": 43.8,
+      "risk_level": "средний",
+      "action": "logged_warning",
+      "reasons": [
+        "CVSS 9.8 (CVE-2016-1908)"
+      ]
+    },
+    {
+      "ip": "192.168.1.14",
+      "requests": 22,
+      "unique_domains": 4,
+      "vt_malicious": 0,
+      "software": [
+        "apache http server 2.4.49"
+      ],
+      "max_cvss": 9.8,
+      "top_cve": "CVE-2021-41773",
+      "risk_score": 43.6,
+      "risk_level": "средний",
+      "action": "logged_warning",
+      "reasons": [
+        "CVSS 9.8 (CVE-2021-41773)"
+      ]
+    },
+    {
+      "ip": "72.27.33.119",
+      "requests": 95,
+      "unique_domains": 95,
+      "vt_malicious": 1,
+      "software": [],
+      "max_cvss": 0.0,
+      "top_cve": "",
+      "risk_score": 23.0,
+      "risk_level": "низкий",
+      "action": "logged_info",
+      "reasons": [
+        "частые DNS-запросы: 95",
+        "VirusTotal malicious=1"
+      ]
+    }
+  ],
+  "dangerous_vulnerabilities": [
+    {
+      "id": "CVE-2021-41773",
+      "title": "A flaw was found in a change made to path normalization in Apache HTTP Server 2.4.49. An attacker could use a path trave",
+      "cvss": 9.8,
+      "software": "apache http server 2.4.49"
+    },
+    {
+      "id": "CVE-2021-42013",
+      "title": "It was found that the fix for CVE-2021-41773 in Apache HTTP Server 2.4.50 was insufficient. An attacker could use a path",
+      "cvss": 9.8,
+      "software": "apache http server 2.4.49"
+    },
+    {
+      "id": "CVE-2016-1908",
+      "title": "The client in OpenSSH before 7.2 mishandles failed cookie generation for untrusted X11 forwarding and relies on the loca",
+      "cvss": 9.8,
+      "software": "openssh 7.2"
+    },
+    {
+      "id": "CVE-2015-8325",
+      "title": "The do_setup_env function in session.c in sshd in OpenSSH through 7.2p2, when the UseLogin feature is enabled and PAM is",
+      "cvss": 7.8,
+      "software": "openssh 7.2"
+    }
+  ]
+}
